@@ -1,5 +1,3 @@
-## 🏆 Best Practices
-
 ### Application Development
 - **Separation of Concerns**: Keep API routes, business logic, and data access separate
 - **Environment Configuration**: Use environment variables for all configuration

@@ -46,7 +46,7 @@ kubectl get svc -n myapp
 kubectl describe svc backend-service -n myapp
 ```
 
-### Performance Issues
+#### Performance Issues
 ```bash
 # Monitor resource usage
 kubectl top pods -n myapp

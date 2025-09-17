@@ -12,7 +12,7 @@ This wiki provides environment-independent information for all contributors and 
 
 ### 📘 Core Documentation
 
-- [API Reference](./API-Reference)
+- [API Reference](./Best-Practices)
 - [Database Design](./Database-Design)
 - [Backend Architecture](./Backend-Architecture)
 - [CI/CD Pipeline](./CI-CD-Pipeline)

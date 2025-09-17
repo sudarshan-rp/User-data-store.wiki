@@ -1,5 +1,3 @@
-## 📚 Additional References
-
 ### FastAPI Documentation
 - [FastAPI Official Docs](https://fastapi.tiangolo.com/)
 - [FastAPI Best Practices](https://github.com/zhanymkanov/fastapi-best-practices)

@@ -14,7 +14,7 @@ This wiki provides environment-independent information for all contributors and 
 
 - [API Reference](./API-Reference)
 - [Database Design](./Database-Design)
-- [Backend Architecture](./Backend-Architecture)
+- [Backend Architecture](./Backend Architecture)
 - [CI/CD Pipeline](./CI-CD-Pipeline)
 - [Debugging & Troubleshooting](./Debugging-&-Troubleshooting)
 - [Contributing Guide](./Contributing-Guide)

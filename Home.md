@@ -35,8 +35,8 @@ This wiki provides environment-independent information for all contributors and 
 
 ### 🧭 Quick Links
 
-- [`main` branch README (EKS)](https://github.com/your-org/your-repo/blob/main/README.md)
-- [`local` branch README](https://github.com/your-org/your-repo/blob/local/README.md)
+- [`main` branch README (EKS)](https://github.com/sudarshan-rp/User-data-store/blob/main/README.md)
+- [`local` branch README](https://github.com/sudarshan-rp/User-data-store/blob/local-deployment/README.md)
 - [EKS Infrastructure IaC](https://github.com/sudarshan-rp/User-data-IaC.git)
 
 ---
